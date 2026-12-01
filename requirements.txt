@@ -1,0 +1,11 @@
+# Credit Card Fraud Detection - Python dependencies
+
+streamlit
+pandas
+numpy
+scikit-learn
+xgboost
+matplotlib
+seaborn
+plotly
+joblib
