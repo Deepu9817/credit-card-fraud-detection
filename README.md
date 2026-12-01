@@ -71,7 +71,7 @@ The requirements file includes the libraries used by the application, including 
 
 **The dataset is not included in this GitHub repository.** The CSV is larger than GitHub's normal 100 MB file limit, so it is provided separately.
 
-Download the dataset from this link:
+Download the dataset from this link: https://drive.google.com/file/d/1-Btbzoi8jB30NeD23eyST_3CoSdSJdnz/view?usp=sharing
 
 **[DOWNLOAD THE CREDIT CARD DATASET – ADD DATASET DOWNLOAD LINK HERE]**
 
